@@ -73,8 +73,8 @@ export default function ProjectShowcase() {
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
           <div>
-            <span className="text-[#AA8B49] text-sm uppercase tracking-wider font-semibold">Our Portfolio</span>
-            <h2 className="text-3xl md:text-4xl font-bold text-[#0F1D3A] mt-2">
+            <span className="text-[#F57C00] text-sm uppercase tracking-wider font-semibold">Our Portfolio</span>
+            <h2 className="text-3xl md:text-4xl font-bold text-[#F57C00] mt-2">
               Infrastructure Engineered for Tomorrow
             </h2>
           </div>
@@ -87,8 +87,8 @@ export default function ProjectShowcase() {
                 onClick={() => setActiveCategory(cat)}
                 className={`px-5 py-2.5 rounded-sm text-sm font-medium transition-all duration-300 ${
                   activeCategory === cat
-                    ? "bg-[#0F1D3A] text-white shadow-md"
-                    : "bg-white text-gray-600 border border-gray-200 hover:border-gray-300 hover:text-[#0F1D3A]"
+                    ? "bg-[#F57C00] text-white shadow-md"
+                    : "bg-white text-gray-600 border border-gray-200 hover:border-gray-300 hover:text-[#F57C00]"
                 }`}
               >
                 {cat}
@@ -109,7 +109,7 @@ export default function ProjectShowcase() {
                 {/* Structural abstract grid overlay */}
                 <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"></div>
                 <div className="relative z-10">
-                  <span className="text-xs uppercase tracking-widest text-[#AA8B49] font-bold block mb-1">
+                  <span className="text-xs uppercase tracking-widest text-[#FFC107] font-bold block mb-1">
                     {project.category}
                   </span>
                   <p className="text-lg font-bold font-serif leading-tight">
@@ -125,14 +125,14 @@ export default function ProjectShowcase() {
               <div className="p-6 flex-grow flex flex-col justify-between">
                 <div>
                   <div className="flex items-center text-xs text-gray-500 mb-2">
-                    <svg className="w-4 h-4 mr-1 text-[#AA8B49]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <svg className="w-4 h-4 mr-1 text-[#F57C00]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                     </svg>
                     {project.location}
                   </div>
                   
-                  <h3 className="text-xl font-bold text-[#0F1D3A] mb-3 group-hover:text-[#AA8B49] transition-colors">
+                  <h3 className="text-xl font-bold text-[#F57C00] mb-3 group-hover:text-[#FFC107] transition-colors">
                     {project.title}
                   </h3>
                   
@@ -142,7 +142,7 @@ export default function ProjectShowcase() {
                 </div>
 
                 <div className="border-t border-gray-100 pt-4 mt-6">
-                  <span className="text-sm font-semibold text-[#0F1D3A] inline-flex items-center group-hover:text-[#AA8B49] transition-colors">
+                  <span className="text-sm font-semibold text-[#F57C00] inline-flex items-center group-hover:text-[#FFC107] transition-colors">
                     View Project Case Study
                     <svg className="w-4 h-4 ml-1.5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />

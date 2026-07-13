@@ -113,11 +113,16 @@ export default function Products() {
   };
 
   return (
-    <div className="bg-gray-50 min-h-screen">
+    <div className="bg-[#FFFFFF] min-h-screen">
       
       {/* Header Banner */}
-      <section className="bg-[#0F1D3A] py-16 relative overflow-hidden">
-        <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:20px_20px]"></div>
+      <section className="relative bg-slate-900 py-20 overflow-hidden">
+        {/* Background image overlay */}
+        <div 
+          className="absolute inset-0 bg-cover bg-center opacity-15 pointer-events-none"
+          style={{ backgroundImage: `url(${pavingBlocks})` }}
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/50 to-slate-900/90 pointer-events-none" />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white tracking-tight">
             Our Material Catalog
@@ -142,8 +147,8 @@ export default function Products() {
                 onClick={() => setActiveCategory(cat)}
                 className={`px-4 py-2.5 text-xs font-semibold uppercase tracking-wider rounded-sm transition-all ${
                   activeCategory === cat
-                    ? "bg-[#0F1D3A] text-white shadow-sm"
-                    : "bg-white text-gray-500 border border-gray-200 hover:border-gray-300 hover:text-[#0F1D3A]"
+                    ? "bg-[#F57C00] text-white shadow-sm"
+                    : "bg-white text-gray-500 border border-gray-200 hover:border-gray-300 hover:text-[#F57C00]"
                 }`}
               >
                 {cat}
@@ -158,7 +163,7 @@ export default function Products() {
               placeholder="Search products..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full bg-white border border-gray-200 px-4 py-2.5 pl-10 rounded-sm text-sm focus:outline-none focus:border-[#AA8B49] focus:ring-1 focus:ring-[#AA8B49]"
+              className="w-full bg-white border border-gray-200 px-4 py-2.5 pl-10 rounded-sm text-sm focus:outline-none focus:border-[#F57C00] focus:ring-1 focus:ring-[#F57C00]"
             />
             <svg className="w-5 h-5 absolute left-3 top-3 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
@@ -192,16 +197,16 @@ export default function Products() {
       </section>
 
       {/* Specifications Request Form */}
-      <section id="contact-specifications" className="bg-[#0F1D3A] py-20 border-t-2 border-[#AA8B49]">
+      <section id="contact-specifications" className="bg-[#F57C00] py-20 border-t-2 border-[#FFC107]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white p-8 sm:p-10 rounded-sm shadow-xl relative overflow-hidden">
             
             {/* Design accents */}
-            <div className="absolute top-0 right-0 w-24 h-24 bg-[#AA8B49]/5 rounded-bl-full pointer-events-none"></div>
+            <div className="absolute top-0 right-0 w-24 h-24 bg-[#FFC107]/10 rounded-bl-full pointer-events-none"></div>
             
             <div className="text-center mb-8">
-              <span className="text-[#AA8B49] text-xs font-bold uppercase tracking-widest">Instant Quotation</span>
-              <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F1D3A] mt-1">
+              <span className="text-[#F57C00] text-xs font-bold uppercase tracking-widest">Instant Quotation</span>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-[#F57C00] mt-1">
                 Request Structural Specifications
               </h2>
               <p className="text-gray-500 text-sm mt-2 max-w-xl mx-auto">
@@ -227,7 +232,7 @@ export default function Products() {
                       required
                       value={formData.name}
                       onChange={(e) => setFormData({...formData, name: e.target.value})}
-                      className="w-full bg-gray-50 border border-gray-250 px-4 py-3 rounded-sm text-sm focus:outline-none focus:bg-white focus:border-[#AA8B49]"
+                      className="w-full bg-gray-50 border border-gray-250 px-4 py-3 rounded-sm text-sm focus:outline-none focus:bg-white focus:border-[#F57C00]"
                       placeholder="e.g., Jean Bosco"
                     />
                   </div>
@@ -238,7 +243,7 @@ export default function Products() {
                       required
                       value={formData.email}
                       onChange={(e) => setFormData({...formData, email: e.target.value})}
-                      className="w-full bg-gray-50 border border-gray-250 px-4 py-3 rounded-sm text-sm focus:outline-none focus:bg-white focus:border-[#AA8B49]"
+                      className="w-full bg-gray-50 border border-gray-250 px-4 py-3 rounded-sm text-sm focus:outline-none focus:bg-white focus:border-[#F57C00]"
                       placeholder="e.g., bosco@civilcompany.rw"
                     />
                   </div>
@@ -251,7 +256,7 @@ export default function Products() {
                       required
                       value={formData.product}
                       onChange={(e) => setFormData({...formData, product: e.target.value})}
-                      className="w-full bg-gray-50 border border-gray-250 px-4 py-3 rounded-sm text-sm focus:outline-none focus:bg-white focus:border-[#AA8B49]"
+                      className="w-full bg-gray-50 border border-gray-250 px-4 py-3 rounded-sm text-sm focus:outline-none focus:bg-white focus:border-[#F57C00]"
                     >
                       <option value="">-- Choose Option --</option>
                       {productsData.map(p => (
@@ -267,7 +272,7 @@ export default function Products() {
                       required
                       value={formData.quantity}
                       onChange={(e) => setFormData({...formData, quantity: e.target.value})}
-                      className="w-full bg-gray-50 border border-gray-250 px-4 py-3 rounded-sm text-sm focus:outline-none focus:bg-white focus:border-[#AA8B49]"
+                      className="w-full bg-gray-50 border border-gray-250 px-4 py-3 rounded-sm text-sm focus:outline-none focus:bg-white focus:border-[#F57C00]"
                       placeholder="e.g., 500 Linear Meters"
                     />
                   </div>
@@ -279,7 +284,7 @@ export default function Products() {
                     rows={4}
                     value={formData.notes}
                     onChange={(e) => setFormData({...formData, notes: e.target.value})}
-                    className="w-full bg-gray-50 border border-gray-250 px-4 py-3 rounded-sm text-sm focus:outline-none focus:bg-white focus:border-[#AA8B49]"
+                    className="w-full bg-gray-50 border border-gray-250 px-4 py-3 rounded-sm text-sm focus:outline-none focus:bg-white focus:border-[#F57C00]"
                     placeholder="Details about site conditions, custom load ratings (e.g. Class F900), or project timeline..."
                   />
                 </div>
@@ -287,7 +292,7 @@ export default function Products() {
                 <div className="text-center">
                   <button
                     type="submit"
-                    className="w-full bg-[#0F1D3A] text-white py-3.5 rounded-sm font-semibold hover:bg-[#AA8B49] transition-all duration-300 shadow-md uppercase tracking-wider text-xs"
+                    className="w-full bg-[#FFC107] text-gray-900 py-3.5 rounded-sm font-semibold hover:bg-[#F57C00] hover:text-white transition-all duration-300 shadow-md uppercase tracking-wider text-xs"
                   >
                     Submit Quotation Request
                   </button>

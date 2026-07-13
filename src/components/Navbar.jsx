@@ -36,8 +36,8 @@ export default function Navbar() {
                 to={link.path}
                 className={`font-medium pb-1 transition-all border-b-2 ${
                   isActive(link.path)
-                    ? 'text-[#0F1D3A] border-[#AA8B49]'
-                    : 'text-gray-500 hover:text-[#0F1D3A] border-transparent hover:border-[#AA8B49]/50'
+                    ? 'text-[#F57C00] border-[#FFC107]'
+                    : 'text-gray-500 hover:text-[#F57C00] border-transparent hover:border-[#FFC107]/50'
                 }`}
               >
                 {link.name}
@@ -45,7 +45,7 @@ export default function Navbar() {
             ))}
             <Link 
               to="/contact" 
-              className="bg-[#0F1D3A] text-white px-5 py-2.5 rounded-sm font-medium hover:bg-[#AA8B49] transition-all duration-300 shadow-sm hover:shadow-md"
+              className="bg-[#F57C00] text-white px-5 py-2.5 rounded-sm font-medium hover:bg-[#FFC107] hover:text-gray-900 transition-all duration-300 shadow-sm hover:shadow-md"
             >
               Get a Quote
             </Link>
@@ -55,7 +55,7 @@ export default function Navbar() {
           <div className="flex items-center md:hidden">
             <button 
               onClick={() => setIsOpen(!isOpen)} 
-              className="text-[#0F1D3A] p-2 focus:outline-none"
+              className="text-[#F57C00] p-2 focus:outline-none"
               aria-label="Toggle menu"
             >
               <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -80,8 +80,8 @@ export default function Navbar() {
               onClick={() => setIsOpen(false)}
               className={`block py-2.5 px-3 rounded-sm font-medium transition-colors ${
                 isActive(link.path)
-                  ? 'bg-gray-50 text-[#0F1D3A] border-l-4 border-[#AA8B49]'
-                  : 'text-gray-600 hover:bg-gray-50 hover:text-[#0F1D3A]'
+                  ? 'bg-gray-50 text-[#F57C00] border-l-4 border-[#FFC107]'
+                  : 'text-gray-600 hover:bg-gray-50 hover:text-[#F57C00]'
               }`}
             >
               {link.name}
@@ -91,7 +91,7 @@ export default function Navbar() {
             <Link 
               to="/contact" 
               onClick={() => setIsOpen(false)}
-              className="block w-full text-center bg-[#0F1D3A] text-white py-3 rounded-sm font-medium hover:bg-[#AA8B49] transition-colors"
+              className="block w-full text-center bg-[#F57C00] text-white py-3 rounded-sm font-medium hover:bg-[#FFC107] hover:text-gray-900 transition-colors"
             >
               Get a Quote
             </Link>

@@ -8,9 +8,11 @@ export default {
     extend: {
       colors: {
         brand: {
-          navy: '#0F1D3A',
-          gold: '#AA8B49',
-          goldLight: '#C3A562',
+          navy: '#F57C00', // Replaced with orange for backward compatibility
+          gold: '#FFC107', // Replaced with yellow for backward compatibility
+          orange: '#F57C00',
+          yellow: '#FFC107',
+          white: '#FFFFFF',
         }
       }
     },

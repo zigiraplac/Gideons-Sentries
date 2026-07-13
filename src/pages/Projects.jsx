@@ -1,5 +1,6 @@
 import React from 'react';
 import ProjectShowcase from '../components/ProjectShowcase';
+import precastDrainage from '../assets/precast_drainage.png';
 
 export default function Projects() {
   const highlights = [
@@ -18,11 +19,16 @@ export default function Projects() {
   ];
 
   return (
-    <div className="bg-gray-50 min-h-screen">
+    <div className="bg-[#FFFFFF] min-h-screen">
       
       {/* Header Banner */}
-      <section className="bg-[#0F1D3A] py-16 relative overflow-hidden">
-        <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:20px_20px]"></div>
+      <section className="relative bg-slate-900 py-20 overflow-hidden">
+        {/* Background image overlay */}
+        <div 
+          className="absolute inset-0 bg-cover bg-center opacity-15 pointer-events-none"
+          style={{ backgroundImage: `url(${precastDrainage})` }}
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/50 to-slate-900/90 pointer-events-none" />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white tracking-tight animate-fade-in">
             Completed Infrastructure Projects
@@ -43,10 +49,10 @@ export default function Projects() {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-10">
             {highlights.map((h, idx) => (
               <div key={idx} className="p-6 bg-gray-50 border border-gray-150 rounded-sm">
-                <div className="w-10 h-10 bg-[#AA8B49]/10 text-[#AA8B49] rounded-sm flex items-center justify-center font-bold mb-4">
+                <div className="w-10 h-10 bg-[#FFC107]/20 text-[#F57C00] rounded-sm flex items-center justify-center font-bold mb-4">
                   ✓
                 </div>
-                <h3 className="text-lg font-bold text-[#0F1D3A] mb-2">{h.title}</h3>
+                <h3 className="text-lg font-bold text-[#F57C00] mb-2">{h.title}</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">{h.body}</p>
               </div>
             ))}
@@ -56,10 +62,10 @@ export default function Projects() {
       </section>
 
       {/* Corporate Partner Logos / Agencies list */}
-      <section className="bg-gray-50 py-16">
+      <section className="bg-[#FFFFFF] py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <span className="text-[#AA8B49] text-xs font-bold uppercase tracking-widest">Our Partners</span>
-          <h2 className="text-xl font-bold text-[#0F1D3A] mt-2 mb-8">
+          <span className="text-[#F57C00] text-xs font-bold uppercase tracking-widest">Our Partners</span>
+          <h2 className="text-xl font-bold text-[#F57C00] mt-2 mb-8">
             Contracted by Leading Developers and Agencies
           </h2>
           <div className="flex flex-wrap justify-center items-center gap-10 opacity-60">
